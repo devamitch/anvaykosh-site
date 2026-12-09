@@ -13,7 +13,7 @@
 - Architectural Philosophy: Offline-First Autonomy, Ephemeral Vision Processing in RAM only, Non-Destructive Provenance, Single-Purpose Craftsmanship.
 
 ## Flagship Client Applications
-- Thrivefold (com.amit.thrivefold, thrivefold://): Mindful fitness, joint biomechanics & on-device pose tracking via MediaPipe with 0 bytes transmitted to cloud.
+- Thrivefold (com.amit.thrivefold, thrivefold://): Mindful fitness, joint biomechanics & on-device pose tracking via MediaPipe with 0 bytes transmitted to cloud. Live on Google Play: https://play.google.com/store/apps/details?id=com.amit.thrivefold
 - Neev (com.amit.neev, neev://): Private family operating system, sacred spaces, and zero-telemetry emergency radar maps with offline vector MBTiles.
 - HarmonyBloom (com.amit.harmonybloom, harmonybloom://): Mindful hormonal harmony, circadian cycle dial, and cryptographic health isolation.
 - BlinkQuest (com.amit.blinkquest, blinkquest://): Vision ergonomics and on-device 30fps Eye Aspect Ratio (EAR) blink rate tracking.

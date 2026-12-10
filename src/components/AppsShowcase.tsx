@@ -1,5 +1,6 @@
 import { ArrowRight, CheckCircle2, ExternalLink, Lock, Smartphone } from 'lucide-react';
 import React, { useState } from 'react';
+import { AdSenseSlot } from './AdSenseSlot';
 import { ECOSYSTEM_APPS, EcosystemApp } from '../data/ecosystemData';
 import { AppDetailModal } from './AppDetailModal';
 
@@ -157,6 +158,7 @@ export const AppsShowcase: React.FC = () => {
               </div>
             </div>
           ))}
+          <AdSenseSlot slot="home" variant="card" />
         </div>
 
         {/* Detail Modal */}

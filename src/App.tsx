@@ -10,7 +10,6 @@ import { CoalescingSimulator } from './components/CoalescingSimulator';
 import { ArchitecturalLaws } from './components/ArchitecturalLaws';
 import { DeveloperSDK } from './components/DeveloperSDK';
 import { Footer } from './components/Footer';
-import { AdSenseSlot } from './components/AdSenseSlot';
 
 interface ErrorBoundaryProps {
   children: ReactNode;
@@ -80,8 +79,6 @@ export const App: React.FC = () => {
           {/* 5 Registered Flagship Client Applications */}
           <AppsShowcase />
 
-          <AdSenseSlot slot="home" className="mx-auto max-w-6xl px-6 py-4" />
-
           {/* 4 Core Foundational Platform Pillars */}
           <PlatformPillars />
 
@@ -99,8 +96,6 @@ export const App: React.FC = () => {
 
           {/* Systems Developer Integration SDK */}
           <DeveloperSDK />
-
-          <AdSenseSlot slot="footer" className="mx-auto max-w-6xl px-6 py-4" />
         </main>
 
         {/* Authoritative Ecosystem Footer */}
